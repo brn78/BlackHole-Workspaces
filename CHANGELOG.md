@@ -4,6 +4,44 @@ Il setup di ogni versione è nella pagina [Releases](https://github.com/brn78/Bl
 Per aggiornare basta **Scarica e installa** in *Sistema → Impostazioni → Aggiornamento del programma* (dalla 1.136.0),
 oppure caricare il setup nello stesso riquadro o eseguirlo sul server: dati, account e impostazioni restano.
 
+## 1.226.0 · 4 dicembre 2026
+
+Il bot delle presenze si adatta alle aziende che non lavorano per cantieri: tre parti diventano opzioni e, con tutte e
+tre spente, il bot è un semplice timbro di entrata e di uscita.
+
+> **Dopo l'aggiornamento**: da solo non cambia niente. Le tre opzioni partono come prima (cantieri cercati, viaggio
+> contato, ferie e permessi gestiti) e l'elenco degli utenti da avvisare è vuoto. Si trovano in *Impostazioni →
+> Telegram e presenze*.
+
+**Novità**
+
+- **Solo le sedi dell'azienda**: nel riquadro «Sedi e cantieri», alla voce «Alla fine di un'attività», si può scegliere
+  di non cercare cantieri. Dalla posizione il bot scrive la sede in cui ci si trova, «Fuori sede» con la città oppure
+  «Senza posizione»; se la chiusura non ha altre domande, l'attività si chiude da sola con il resoconto. Nella pagina
+  Presenze la colonna diventa «Luogo», e l'ufficio sceglie il luogo al posto del cantiere quando aggiunge o corregge
+  un'attività.
+- **Viaggio non contato**: «Conta il viaggio» si può spegnere. Tutto il tempo è lavoro, niente chilometri, e le colonne
+  del viaggio spariscono dagli elenchi e dai totali. «Ricalcola le ore» toglie il viaggio stimato alle attività già
+  registrate e lo rimette quando si riaccende; un viaggio scritto a mano dall'ufficio resta.
+- **Ferie e permessi che si spengono**: con «Gestisci ferie e permessi» spento spariscono la voce dal bot e la scheda
+  dalla pagina. Le richieste rimaste da approvare si decidono ancora, e quelle già fatte restano nei conti e nei report.
+- **Avviso delle richieste a chi si vuole**: in «Avvisa di ogni richiesta anche» si scelgono gli utenti che ricevono un
+  avviso quando una persona chiede, cambia o elimina una richiesta di ferie o di permesso, e quando la richiesta viene
+  approvata, rifiutata o revocata. L'avviso arriva nella campanella e poi per email e su Telegram, con le preferenze e
+  gli orari di ognuno. Chi non può vedere le presenze di tutti riceve solo l'essenziale: chi, ferie o permesso, quando.
+  Le assenze registrate dall'ufficio non vengono mandate.
+- **Il bot come timbro**: con le sole sedi, il viaggio non contato, ferie e permessi non gestiti e nessuna domanda alla
+  chiusura, la persona manda la posizione per entrare e la rimanda per uscire, e riceve subito il resoconto con il
+  luogo e le ore. Ogni parte si riaccende per conto suo quando serve.
+- **Informativa sulla posizione**: il testo proposto dal programma segue le scelte, e non parla di viaggio o di
+  cantieri quando sono spenti.
+
+**Correzioni**
+
+- **Presenze, correzione di un'attività in sede**: una sede dell'azienda lasciata com'era in una correzione diventava
+  lavoro generico. Ora resta una sede.
+- **Guida**: aggiornato il capitolo delle presenze.
+
 ## 1.225.15 · 22 novembre 2026
 
 Un ultimo giro di prova sulle parti che finora si erano viste poco: «Importa da una cartella» degli impianti, le

@@ -80,7 +80,8 @@ scritto male non si salva.
 
 **👷 Azienda**<br>
 Personale con corsi, visite e documenti in scadenza, **presenze** dal bot di Telegram o dall'ufficio (cantieri, mezzi,
-viaggio, ferie e permessi, chiusura del mese, report per persona, cantiere e cliente), **comunicazioni** al personale con
+viaggio, ferie e permessi, chiusura del mese, report per persona, cantiere e cliente; oppure un semplice timbro di
+entrata e di uscita con le sole sedi dell'azienda), **comunicazioni** al personale con
 presa visione e risposte, **indicatori** dell'azienda, dei reparti e delle persone con
 obiettivi, valutazioni e premi di fine anno (facoltativi, con i nomi che si vogliono), mezzi e attrezzature con
 revisioni e tagliandi, noleggi e leasing, chi li ha in consegna e chi li aveva in un giorno, le **multe** con i
